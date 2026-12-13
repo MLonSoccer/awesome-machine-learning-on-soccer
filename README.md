@@ -43,6 +43,7 @@ This repo is created to track awesome links, research papers, and open source pr
 ### Tutorial
 
 - [Soccer Analytics Tutorials](https://github.com/devinpleuler/analytics-handbook#soccer-analytics-tutorials)
+- [Fit your own soccer xG model](https://github.com/sports-data-hq/soccer-xg-model) - a Python script that fits a logistic-regression xG model on real shot locations and scores it on held-out shots.
 
 
 
