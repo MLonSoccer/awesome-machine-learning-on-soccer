@@ -16,11 +16,13 @@ This repo is created to track awesome links, research papers, and open source pr
 - [Soccer Video and Player Position Dataset](http://home.ifi.uio.no/paalh/dataset/alfheim/)
 - [Football (Soccer) Player and Ball Localization](https://haizaha.com/datasets/soccer-player-and-ball-localization)
 - [Footalytics Settled Predictions](https://github.com/footalytics/footalytics-data) — public scored AI 1X2 CSV (free, no signup, CC BY 4.0; pre-kickoff picks graded after the match; daily update). Live board: https://footalytics.farvor.com/accuracy
+- [NeonOdds Forecast vs results](https://github.com/neonodds-research/forecast-vs-results) - pre-match win/draw/loss probabilities next to final scores for 396 matches in 13 competitions, Nov-Dec 2026 (CSV, CC BY 4.0, [DOI](https://doi.org/10.5281/zenodo.24986504))
 
 ### Website
 - [Football-Lineups](https://www.football-lineups.com)
 - [Football-Data](https://www.football-data.co.uk/data.php)
 - [Footalytics](https://footalytics.farvor.com) - AI football match predictions (win/draw/loss probabilities, confidence tiers, team ratings) with a publicly graded accuracy ledger of all past picks
+- [NeonOdds track record](https://neonodds.com/track-record) - calibration of pre-match football forecasts: how often outcomes happened in each probability band, misses included
 
 ---
 ## Tools
